@@ -5,7 +5,6 @@ Créer une petite calculatrice fonctionnelle entièrement en **HTML, CSS et Java
 L’objectif est de manipuler le **DOM**, les **événements**, et la **logique de calcul**, tout en construisant une interface simple et agréable à utiliser.
 
 ---
-
 ## Consignes
 
 ### 1. Structure (HTML)

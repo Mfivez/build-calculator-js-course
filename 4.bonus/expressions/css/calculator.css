@@ -1,0 +1,57 @@
+.calculator {
+    width: var(--calc-w);
+    padding: 16px;
+    border-radius: var(--radius-lg) ;
+    background: var(--calc-bg);
+    box-shadow: var(--calc-shadow);
+
+    transition: background 900ms ease;
+}
+
+.expression {
+    height: 28px;
+    padding: 8px 12px;
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+
+    background: var(--display-bg);
+    color: rgba(255, 255, 255, 0.65);
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.display {
+    height: var(--display-h);
+    padding: 12px;
+    border-radius: 0 0 var(--radius-md) var(--radius-md) ;
+
+    background: var(--display-bg);
+    color: var(--display-fg);
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    font-size: 32px;
+    font-weight: 600;
+    overflow: hidden;
+
+    transition: background 900ms ease, box-shadow 900ms ease;
+}
+
+.buttons {
+    margin-top: 12px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--gap);
+
+    grid-auto-rows: var(--btn-h);
+}

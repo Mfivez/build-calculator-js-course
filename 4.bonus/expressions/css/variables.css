@@ -1,0 +1,76 @@
+:root {
+    --font: system-ui, Arial, sans-serif;
+
+    --page-bg: #f3f4f6;
+
+    --calc-bg: #ffffff;
+    --calc-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+    --display-bg: #111827;
+    --display-fg: #ffffff;
+
+    --btn-bg: #e5e7eb;
+    --btn-fg: #111827;
+
+    --btn-op-bg: #dbeafe;
+    --btn-clear-bg: #fee2e2;
+    --btn-equals-bg: #bbf7d0;
+    --btn-delete-bg: #fde68a;
+
+    --btn-hover: #d1d5db;
+    --btn-op-hover: #bfdbfe;
+    --btn-clear-hover: #fecaca;
+    --btn-equals-hover: #86efac;
+    --btn-delete-hover: #fcd34d;
+
+    --pressed-scale: 0.98;
+
+    --active-op-outline: 3px solid rgba(17, 24, 39, 0.25);
+    --active-op-ring: 0 0 0 2px rgba(0, 0, 0, 0.15);
+
+    --radius-lg: 16px;
+    --radius-md: 12px;
+
+    --gap: 10px;
+    --btn-h: 56px;
+    --display-h: 72px;
+    --calc-w: 320px;
+
+    --focus-outline: 3px solid rgba(59, 130, 246, 0.7);
+    --focus-offset: 2px;
+
+    --theme-btn-bg: #111827;
+    --theme-btn-fg: #ffffff;
+    --theme-btn-hover: #0f172a;
+}
+
+body.dark {
+    --page-bg: #0b1220;
+
+    --calc-bg: #111827;
+    --calc-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+
+    --display-bg: #030712;
+    --display-fg: #ffffff;
+
+    --btn-bg: #1f2937;
+    --btn-fg: #ffffff;
+
+    --btn-op-bg: #1e3a8a;
+    --btn-clear-bg: #7f1d1d;
+    --btn-equals-bg: #14532d;
+    --btn-delete-bg: #78350f;
+
+    --btn-hover: #374151;
+    --btn-op-hover: #1d4ed8;
+    --btn-clear-hover: #991b1b;
+    --btn-equals-hover: #166534;
+    --btn-delete-hover: #92400e;
+
+    --active-op-outline: 3px solid rgba(255, 255, 255, 0.55);
+    --active-op-ring: 0 0 0 2px rgba(0, 0, 0, 0.35);
+
+    --theme-btn-bg: #0b1220;
+    --theme-btn-fg: #ffffff;
+    --theme-btn-hover: #111827;
+}

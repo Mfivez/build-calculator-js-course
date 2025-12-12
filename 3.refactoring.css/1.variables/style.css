@@ -1,0 +1,202 @@
+:root {
+    --font: system-ui, Arial, sans-serif;
+
+    --page-bg: #f3f4f6;
+
+    --calc-bg: #ffffff;
+    --calc-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+    --display-bg: #111827;
+    --display-fg: #ffffff;
+
+    --btn-bg: #e5e7eb;
+    --btn-fg: #111827;
+
+    --btn-op-bg: #dbeafe;
+    --btn-clear-bg: #fee2e2;
+    --btn-equals-bg: #bbf7d0;
+    --btn-delete-bg: #fde68a;
+
+    --active-op-outline: 3px solid rgba(17, 24, 39, 0.25);
+
+    --radius-lg: 16px;
+    --radius-md: 12px;
+
+    --gap: 10px;
+    --btn-h: 56px;
+    --display-h: 72px;
+    --calc-w: 320px;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background: var(--page-bg);
+}
+
+.calculator {
+    width: var(--calc-w);
+    padding: 16px;
+    border-radius: var(--radius-lg);
+    background: var(--calc-bg);
+    box-shadow: var(--calc-shadow);
+}
+
+.display {
+    height: var(--display-h);
+    padding: 12px;
+    border-radius: var(--radius-md);
+
+    background: var(--display-bg);
+    color: var(--display-fg);
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    font-size: 32px;
+    font-weight: 600;
+    overflow: hidden;
+}
+
+.buttons {
+    margin-top: 12px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--gap);
+
+    grid-auto-rows: var(--btn-h); /* important pour le "=" sur 2 lignes */
+}
+
+.buttons button {
+    height: var(--btn-h);
+    border: none;
+    border-radius: var(--radius-md);
+
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+    background: var(--btn-bg);
+    color: var(--btn-fg);
+}
+
+.buttons button:hover {
+    filter: brightness(0.97);
+}
+
+.buttons button:active {
+    transform: scale(0.98);
+}
+
+/* Opérateurs */
+button[data-op] {
+    background: #dbeafe;
+}
+
+button[data-op] {
+    background: var(--btn-op-bg);
+}
+
+button[data-action="clear"] {
+    background: var(--btn-clear-bg);
+}
+
+button[data-action="equals"] {
+    background: var(--btn-equals-bg);
+}
+
+button[data-action="delete"] {
+    background: var(--btn-delete-bg);
+}
+
+button.active-op {
+    outline: var(--active-op-outline);
+}
+
+.theme-toggle {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+
+    background: #111827;
+    color: white;
+    font-weight: 600;
+}
+
+/* Mode sombre */
+body.dark {
+    background: #0b1220;
+}
+
+body.dark .calculator {
+    background: #111827;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+body.dark .display {
+    background: #030712;
+}
+
+body.dark .buttons button {
+    background: #1f2937;
+    color: white;
+}
+
+body.dark button[data-op] {
+    background: #1e3a8a;
+}
+
+body.dark button[data-action="clear"] {
+    background: #7f1d1d;
+}
+
+body.dark button[data-action="equals"] {
+    background: #14532d;
+}
+
+body.dark button[data-action="delete"] {
+    background: #78350f;
+}
+
+body.dark button[data-action="decimal"] {
+    background: #660768;
+}
+
+/* Un bouton qui prend 2 colonnes */
+.span-2 {
+    grid-column: span 2;
+}
+
+/* Un bouton qui prend 2 lignes */
+.buttons button.span-rows {
+    grid-row: span 2;
+    height: 100%;        /* prend toute la hauteur des 2 lignes */
+    align-self: stretch; /* s'étire dans la grille */
+}
+
+button.active-op {
+    outline: 3px solid rgba(17, 24, 39, 0.25);
+}
+
+/* Plus visible en mode sombre */
+body.dark button.active-op {
+    outline: 3px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.25);
+}

@@ -1,0 +1,164 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background: #f3f4f6;
+}
+
+.calculator {
+    width: 320px;
+    padding: 16px;
+    border-radius: 16px;
+    background: white;
+}
+
+.display {
+    height: 72px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #111827;
+    color: white;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    font-size: 32px;
+    font-weight: 600;
+    overflow: hidden;
+}
+
+.buttons {
+    margin-top: 12px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.buttons button {
+    height: 56px;
+    border: none;
+    border-radius: 12px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+    background: #e5e7eb;
+}
+
+.buttons button:hover {
+    filter: brightness(0.97);
+}
+
+.buttons button:active {
+    transform: scale(0.98);
+}
+
+/* Opérateurs */
+button[data-op] {
+    background: #dbeafe;
+}
+
+/* Clear */
+button[data-action="clear"] {
+    background: #fee2e2;
+}
+
+/* Equals */
+button[data-action="equals"] {
+    background: #bbf7d0;
+}
+
+button[data-action="delete"] {
+    background: #fde68a;
+}
+
+button[data-action="decimal"] {
+    background: #ffc58b;
+}
+
+.theme-toggle {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+
+    background: #111827;
+    color: white;
+    font-weight: 600;
+}
+
+/* Mode sombre */
+body.dark {
+    background: #0b1220;
+}
+
+body.dark .calculator {
+    background: #111827;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+body.dark .display {
+    background: #030712;
+}
+
+body.dark .buttons button {
+    background: #1f2937;
+    color: white;
+}
+
+body.dark button[data-op] {
+    background: #1e3a8a;
+}
+
+body.dark button[data-action="clear"] {
+    background: #7f1d1d;
+}
+
+body.dark button[data-action="equals"] {
+    background: #14532d;
+}
+
+body.dark button[data-action="delete"] {
+    background: #78350f;
+}
+
+body.dark button[data-action="decimal"] {
+    background: #660768;
+}
+
+/* Un bouton qui prend 2 colonnes */
+.span-2 {
+    grid-column: span 2;
+}
+
+/* Un bouton qui prend 2 lignes */
+.buttons button.span-rows {
+    grid-row: span 2;
+    height: 100%;        /* prend toute la hauteur des 2 lignes */
+    align-self: stretch; /* s'étire dans la grille */
+}
+
+button.active-op {
+    outline: 3px solid rgba(17, 24, 39, 0.25);
+}
+
+/* Plus visible en mode sombre */
+body.dark button.active-op {
+    outline: 3px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.25);
+}

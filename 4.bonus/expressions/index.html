@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculatrice</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="calculator">
+
+    <!-- Affichage -->
+    <button class="theme-toggle" id="themeToggle">Mode sombre</button>
+
+    <div class="expression" id="expression"></div>
+    <div class="display" id="display">0</div>
+
+    <!-- Boutons -->
+    <div class="buttons">
+        <!-- Ligne 1 -->
+        <button data-action="clear">C</button>
+        <button data-action="delete">DEL</button>
+        <button data-op="÷">÷</button>
+        <button data-op="×">×</button>
+
+        <!-- Ligne 2 -->
+        <button data-value="7">7</button>
+        <button data-value="8">8</button>
+        <button data-value="9">9</button>
+        <button data-op="-">-</button>
+
+        <!-- Ligne 3 -->
+        <button data-value="4">4</button>
+        <button data-value="5">5</button>
+        <button data-value="6">6</button>
+        <button data-op="+">+</button>
+
+        <!-- Ligne 4 -->
+        <button data-value="1">1</button>
+        <button data-value="2">2</button>
+        <button data-value="3">3</button>
+        <button data-action="equals" class="span-rows">=</button>
+
+        <!-- Ligne 5 -->
+        <button data-value="0" class="span-2">0</button>
+        <button data-action="decimal">.</button>
+    </div>
+
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
